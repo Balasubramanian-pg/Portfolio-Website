@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Syne } from "next/font/google";
 import { LenisProvider } from "@/components/effects/lenis-provider";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import "./globals.css";
@@ -16,8 +16,15 @@ const geistMono = Geist_Mono({
   display: "swap",
 });
 
+const syne = Syne({
+  variable: "--font-syne",
+  subsets: ["latin"],
+  weight: ["500", "600", "700", "800"],
+  display: "swap",
+});
+
 export const metadata: Metadata = {
-  title: "Balasubramanian PG — BI Consultant & Data Strategist",
+  title: "Balasubramanian PG | BI Consultant & Data Strategist",
   description:
     "Architecting scalable Power BI ecosystems, advanced SQL data models, and automated reporting pipelines that replace corporate guesswork with decisive executive strategy.",
   keywords: [
@@ -40,16 +47,12 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} dark`}
+      className={`${geistSans.variable} ${geistMono.variable} ${syne.variable} dark`}
     >
       <head>
         <link
           rel="stylesheet"
           href="https://fonts.cdnfonts.com/css/avenir-next-cyr"
-        />
-        <link
-          rel="stylesheet"
-          href="https://db.onlinewebfonts.com/c/b6539b6d3432c623d8d4f9cc2a29589e?family=Berlin+Sans+FB+Demi+Bold"
         />
       </head>
       <body className="min-h-screen bg-background font-sans text-foreground antialiased">
