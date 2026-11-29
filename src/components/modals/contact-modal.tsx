@@ -84,7 +84,7 @@ export function ContactModal({
         {/* Direct Details Strip */}
         <div className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-white/10 bg-white/[0.03] px-3.5 py-2.5 text-xs">
           <div className="flex items-center gap-2 text-muted-foreground">
-            <IconMail className="size-4 text-[#6ea8ff]" />
+            <IconMail className="size-4 text-[#c4a5ff]" />
             <span className="text-white">{PROFILE.email}</span>
           </div>
           <div className="flex items-center gap-3">
@@ -99,7 +99,7 @@ export function ContactModal({
             >
               {copied ? (
                 <>
-                  <IconCheck className="size-3 text-emerald-400" />
+                  <IconCheck className="size-3 text-[#c6ff33]" />
                   Copied
                 </>
               ) : (
@@ -189,7 +189,7 @@ export function ContactModal({
             </div>
 
             {status === "mailto" && (
-              <p className="text-xs text-[#90c5ff]">
+              <p className="text-xs text-[#c4a5ff]">
                 Your default mail client has been opened with a pre-filled draft
                 to {PROFILE.email}.
               </p>
