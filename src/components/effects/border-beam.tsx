@@ -14,13 +14,13 @@ export function BorderBeam({ className }: { className?: string }) {
       )}
     >
       <div
-        className="animate-border-beam absolute -inset-[120%] opacity-80"
+        className="animate-border-beam absolute -inset-[120%] opacity-85"
         style={{
           background:
-            "conic-gradient(from 0deg, transparent 0deg 300deg, #0065fc 328deg, #a9ccff 345deg, transparent 360deg)",
+            "conic-gradient(from 0deg, transparent 0deg 295deg, #7d39eb 325deg, #c6ff33 345deg, transparent 360deg)",
         }}
       />
-      <div className="absolute inset-[1px] rounded-[inherit] bg-[#0d0d10]" />
+      <div className="absolute inset-[1px] rounded-[inherit] bg-[#09090b]" />
     </div>
   );
 }
@@ -42,7 +42,7 @@ export function ShineBorderFrame({
         className="motion-safe:animate-shine pointer-events-none absolute inset-0 rounded-2xl opacity-75"
         style={{
           backgroundImage:
-            "linear-gradient(125deg, rgba(255,255,255,0.12) 0%, rgba(0,101,252,0.85) 35%, rgba(169,204,255,0.95) 50%, rgba(0,101,252,0.7) 65%, rgba(255,255,255,0.12) 100%)",
+            "linear-gradient(125deg, rgba(255,255,255,0.12) 0%, rgba(125,57,235,0.85) 35%, rgba(198,255,51,0.75) 50%, rgba(125,57,235,0.75) 65%, rgba(255,255,255,0.12) 100%)",
         }}
       />
       <div className="relative overflow-hidden rounded-[14.5px] bg-[#0e0e11]">
