@@ -13,18 +13,7 @@ import { EngagementsSection } from "@/components/sections/engagements-section";
 import { BottomCtaSection } from "@/components/sections/bottom-cta-section";
 import { CaseStudyModal } from "@/components/modals/case-study-modal";
 import { ContactModal } from "@/components/modals/contact-modal";
-import {
-  DEEP_DIVE_PROJECTS,
-  FEATURED_PROJECTS,
-  SIMULATION_PROJECTS,
-  type ProjectItem,
-} from "@/data/projects";
-
-const ALL_PROJECTS = [
-  ...FEATURED_PROJECTS,
-  ...DEEP_DIVE_PROJECTS,
-  ...SIMULATION_PROJECTS,
-];
+import { type ProjectItem } from "@/data/projects";
 
 export default function PortfolioPage() {
   const [contactOpen, setContactOpen] = React.useState(false);
@@ -37,20 +26,12 @@ export default function PortfolioPage() {
     setContactOpen(true);
   };
 
-  const handleSelectProjectById = (id: string) => {
-    const found = ALL_PROJECTS.find((p) => p.id === id);
-    if (found) setSelectedProject(found);
-  };
-
   return (
     <>
       <Navbar onOpenContact={() => handleOpenContact()} />
 
       <main className="min-h-screen overflow-hidden bg-background">
-        <HeroSection
-          onOpenContact={() => handleOpenContact()}
-          onSelectProject={handleSelectProjectById}
-        />
+        <HeroSection onOpenContact={() => handleOpenContact()} />
         <LogoStripSection />
         <EdgeFeaturesSection />
         <CompetenciesSection />
