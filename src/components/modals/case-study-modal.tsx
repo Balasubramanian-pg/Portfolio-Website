@@ -55,8 +55,8 @@ export function CaseStudyModal({
         </div>
 
         {/* Highlight Banner */}
-        <div className="mt-4 flex items-center gap-2 rounded-xl border border-primary/25 bg-primary/10 px-4 py-3 text-sm font-medium text-[#90c5ff]">
-          <IconTrendingUp className="size-4 shrink-0 text-primary" />
+        <div className="mt-4 flex items-center gap-2 rounded-xl border border-[#c6ff33]/25 bg-[#c6ff33]/10 px-4 py-3 text-sm font-medium text-[#c6ff33]">
+          <IconTrendingUp className="size-4 shrink-0 text-[#c6ff33]" />
           <span>{project.metricHighlight}</span>
         </div>
 
@@ -68,7 +68,7 @@ export function CaseStudyModal({
           <ul className="space-y-2 text-sm text-white/90">
             {project.impactPoints.map((point) => (
               <li key={point} className="flex items-start gap-2.5">
-                <IconCheck className="mt-0.5 size-4 shrink-0 text-[#6ea8ff]" />
+                <IconCheck className="mt-0.5 size-4 shrink-0 text-[#c6ff33]" />
                 <span>{point}</span>
               </li>
             ))}
@@ -92,7 +92,7 @@ export function CaseStudyModal({
             href={project.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 rounded-full bg-primary px-5 py-2 text-sm font-medium text-primary-foreground shadow-[0_0_24px_rgba(0,101,252,0.35)] transition-colors hover:bg-primary/90"
+            className="inline-flex items-center gap-1.5 rounded-full bg-primary px-5 py-2 text-sm font-medium text-primary-foreground shadow-[0_0_24px_rgba(125,57,235,0.4)] transition-colors hover:bg-primary/90"
           >
             {project.ctaLabel}
             <IconArrowUpRight className="size-4" />
