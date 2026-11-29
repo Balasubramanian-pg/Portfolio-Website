@@ -3,7 +3,7 @@
 @theme inline {
   --font-sans: "Avenir Next Cyr", var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
   --font-heading: var(--font-syne), var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
-  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
+  --font-mono: var(--font-quicksand), var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -81,6 +81,11 @@
 
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-heading);
+  }
+
+  .font-mono, code, pre, kbd, samp {
+    font-family: var(--font-mono);
+    font-weight: 600;
   }
 }
 
