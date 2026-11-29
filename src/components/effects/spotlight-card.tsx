@@ -40,30 +40,30 @@ export function SpotlightCard({
       )}
       {...props}
     >
-      {/* Pointer-tracking 1px cobalt border glow */}
+      {/* Pointer-tracking 1px violet-to-lime border glow */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 rounded-2xl opacity-0 transition-opacity duration-300 group-hover:opacity-100"
         style={{
           background:
-            "radial-gradient(240px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), #6EA8FF, #0065FC 45%, transparent 80%)",
+            "radial-gradient(240px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), #c6ff33, #7d39eb 48%, transparent 80%)",
         }}
       />
 
-      {/* Inner obsidian surface */}
+      {/* Inner black surface */}
       <div
         className={cn(
-          "relative h-full w-full overflow-hidden rounded-[15px] bg-[#0a0a0a]",
+          "relative h-full w-full overflow-hidden rounded-[15px] bg-[#08080a]",
           innerClassName
         )}
       >
-        {/* Subtle #151418 inner radial wash */}
+        {/* Subtle violet inner radial wash */}
         <div
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100"
           style={{
             background:
-              "radial-gradient(360px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(0, 101, 252, 0.11), rgba(21, 20, 24, 0.9) 60%, transparent 100%)",
+              "radial-gradient(360px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(125, 57, 235, 0.14), rgba(17, 15, 23, 0.92) 60%, transparent 100%)",
           }}
         />
         <div className="relative z-10 h-full">{children}</div>
