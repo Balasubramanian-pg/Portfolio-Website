@@ -48,7 +48,7 @@ export const ABOUT_SLIDES: AboutSlide[] = [
     index: "02",
     label: "Methodology",
     quote:
-      "I break down intricate business bottlenecks into sequential, data-driven solutions—pairing technical precision with commercial insight across pricing, HRMS, and architecture audits.",
+      "I break down intricate business bottlenecks into sequential, data-driven solutions, pairing technical precision with commercial insight across pricing, HRMS, and architecture audits.",
     author: "Balasubramanian PG",
     role: "Procedural Problem Solver",
     org: "SQL · Power BI · Power Platform",
