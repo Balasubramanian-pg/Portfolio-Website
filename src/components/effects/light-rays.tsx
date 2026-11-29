@@ -60,10 +60,10 @@ export function LightRays({ className = "" }: { className?: string }) {
         float intensity = (r1 * 0.45 + r2 * 0.75 + r3 * 0.45 + r4 * 0.3 + r5 * 0.3);
         float topGlow = exp(-pow((uv.x - 0.5) * 1.9, 2.0)) * smoothstep(0.15, 1.0, uv.y) * 0.32;
 
-        vec3 cobalt = vec3(0.0, 0.396, 0.988);
-        vec3 sky = vec3(0.302, 0.580, 1.0);
-        vec3 color = mix(cobalt, sky, clamp(intensity, 0.0, 1.0));
-        float alpha = clamp((intensity * 0.26 + topGlow) * smoothstep(0.02, 0.55, uv.y), 0.0, 0.55);
+        vec3 violet = vec3(0.490, 0.224, 0.922);
+        vec3 lime = vec3(0.776, 1.0, 0.200);
+        vec3 color = mix(violet, lime, clamp(intensity * 0.22, 0.0, 0.28));
+        float alpha = clamp((intensity * 0.28 + topGlow) * smoothstep(0.02, 0.55, uv.y), 0.0, 0.55);
 
         gl_FragColor = vec4(color * alpha, alpha);
       }
@@ -165,7 +165,7 @@ export function LightRays({ className = "" }: { className?: string }) {
         className="absolute inset-0"
         style={{
           background:
-            "radial-gradient(ellipse 70% 50% at 50% 0%, rgba(0, 101, 252, 0.22), transparent 72%)",
+            "radial-gradient(ellipse 70% 50% at 50% 0%, rgba(125, 57, 235, 0.24), transparent 72%)",
         }}
       />
       <canvas ref={canvasRef} className="h-full w-full opacity-90" />
