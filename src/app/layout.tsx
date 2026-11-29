@@ -42,6 +42,16 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} dark`}
     >
+      <head>
+        <link
+          rel="stylesheet"
+          href="https://fonts.cdnfonts.com/css/avenir-next-cyr"
+        />
+        <link
+          rel="stylesheet"
+          href="https://db.onlinewebfonts.com/c/b6539b6d3432c623d8d4f9cc2a29589e?family=Berlin+Sans+FB+Demi+Bold"
+        />
+      </head>
       <body className="min-h-screen bg-background font-sans text-foreground antialiased">
         <TooltipProvider delayDuration={150}>
           <LenisProvider>{children}</LenisProvider>
