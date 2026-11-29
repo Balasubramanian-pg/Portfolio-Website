@@ -34,7 +34,7 @@ export function EngagementsSection({
 
   return (
     <section id="engagements" className="relative overflow-hidden py-20 sm:py-24">
-      {/* Ambient #0065FC Glow Orbs */}
+      {/* Ambient Violet Glow Orbs */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute left-1/2 top-24 -z-0 h-80 w-80 -translate-x-1/2 rounded-full bg-primary/15 blur-3xl"
@@ -87,7 +87,7 @@ export function EngagementsSection({
               )}
             >
               Advisory &amp; Roles
-              <span className="rounded-full bg-primary px-2 py-0.5 text-[10px] font-semibold text-white">
+              <span className="rounded-full bg-[#c6ff33] px-2 py-0.5 text-[10px] font-semibold text-black">
                 Remote
               </span>
             </button>
@@ -104,7 +104,7 @@ export function EngagementsSection({
                 className={cn(
                   "relative flex flex-col justify-between overflow-hidden rounded-2xl p-6 transition-transform duration-300",
                   isHighlighted
-                    ? "bg-primary text-white shadow-[0_24px_60px_rgba(0,101,252,0.35)]"
+                    ? "bg-[#7d39eb] text-white shadow-[0_24px_60px_rgba(125,57,235,0.4)]"
                     : "border border-border bg-muted/50 text-foreground backdrop-blur-md"
                 )}
               >
@@ -137,7 +137,7 @@ export function EngagementsSection({
                         className={cn(
                           "rounded-full px-2.5 py-0.5 font-mono text-[10px] font-medium",
                           isHighlighted
-                            ? "bg-white/20 text-white"
+                            ? "bg-[#c6ff33] text-black"
                             : "bg-white/10 text-muted-foreground"
                         )}
                       >
@@ -212,10 +212,10 @@ export function EngagementsSection({
                         aria-label="Estimate data sources in scope"
                         className="solaris-range mt-2.5 w-full rounded-full"
                         style={{
-                          background: `linear-gradient(to right, #ffffff ${sliderPercent}%, rgba(255,255,255,0.28) ${sliderPercent}%)`,
+                          background: `linear-gradient(to right, #c6ff33 ${sliderPercent}%, rgba(255,255,255,0.28) ${sliderPercent}%)`,
                         }}
                       />
-                      <div className="mt-2 font-mono text-[11px] text-white/90">
+                      <div className="mt-2 font-mono text-[11px] text-[#c6ff33]">
                         {scopeLabel}
                       </div>
                     </div>
@@ -235,7 +235,7 @@ export function EngagementsSection({
                   <ul className="space-y-2.5 text-sm">
                     {isHighlighted && (
                       <li className="flex items-start gap-2.5 font-medium text-white">
-                        <IconCheck className="mt-0.5 size-4 shrink-0 text-white" />
+                        <IconCheck className="mt-0.5 size-4 shrink-0 text-[#c6ff33]" />
                         <span>
                           Scoped for {dataSources}{" "}
                           {dataSources === 1 ? "data source" : "data sources"}
@@ -255,7 +255,7 @@ export function EngagementsSection({
                         <IconCheck
                           className={cn(
                             "mt-0.5 size-4 shrink-0",
-                            isHighlighted ? "text-white" : "text-[#6ea8ff]"
+                            isHighlighted ? "text-[#c6ff33]" : "text-[#c6ff33]"
                           )}
                         />
                         <span>{bullet}</span>
@@ -280,7 +280,7 @@ export function EngagementsSection({
                       href={PROFILE.links.linkedin}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex h-10 w-full items-center justify-center rounded-full bg-primary px-5 text-sm font-medium text-primary-foreground shadow-[0_0_24px_rgba(0,101,252,0.3)] transition-colors hover:bg-primary/90"
+                      className="inline-flex h-10 w-full items-center justify-center rounded-full bg-primary px-5 text-sm font-medium text-primary-foreground shadow-[0_0_24px_rgba(125,57,235,0.35)] transition-colors hover:bg-primary/90"
                     >
                       {tier.ctaLabel}
                     </a>
