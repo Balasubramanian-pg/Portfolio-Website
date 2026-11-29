@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Quicksand, Syne } from "next/font/google";
+import { Geist, Jost, Quicksand } from "next/font/google";
 import { LenisProvider } from "@/components/effects/lenis-provider";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import "./globals.css";
@@ -17,10 +17,10 @@ const quicksand = Quicksand({
   display: "swap",
 });
 
-const syne = Syne({
-  variable: "--font-syne",
+const jost = Jost({
+  variable: "--font-jost",
   subsets: ["latin"],
-  weight: ["500", "600", "700", "800"],
+  weight: ["500", "600", "700"],
   display: "swap",
 });
 
@@ -48,7 +48,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${quicksand.variable} ${syne.variable} dark`}
+      className={`${geistSans.variable} ${quicksand.variable} ${jost.variable} dark`}
     >
       <head>
         <link
