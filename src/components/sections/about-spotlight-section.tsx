@@ -37,8 +37,8 @@ export function AboutSpotlightSection() {
       />
 
       <div className="relative z-10 mx-auto max-w-5xl px-4 sm:px-6">
-        <div className="mb-6 flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-[#6ea8ff]">
-          <span className="size-2 rounded-full bg-primary" />
+        <div className="mb-6 flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-[#c6ff33]">
+          <span className="size-2 rounded-full bg-[#c6ff33]" />
           About &amp; Consulting Philosophy · {current.label}
         </div>
 
@@ -68,7 +68,7 @@ export function AboutSpotlightSection() {
                 href={PROFILE.links.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 rounded-full border border-border bg-card/70 px-2.5 py-0.5 text-xs text-[#6ea8ff] transition-colors hover:border-primary/50 hover:text-white"
+                className="inline-flex items-center gap-1 rounded-full border border-border bg-card/70 px-2.5 py-0.5 text-xs text-[#c4a5ff] transition-colors hover:border-primary/50 hover:text-white"
               >
                 LinkedIn
                 <IconArrowUpRight className="size-3" />
@@ -110,7 +110,7 @@ export function AboutSpotlightSection() {
                         />
                         <span
                           key={`sq-${activeIdx}`}
-                          className="animate-square-move absolute top-1/2 size-2 -translate-y-1/2 bg-white shadow"
+                          className="animate-square-move absolute top-1/2 size-2 -translate-y-1/2 bg-[#c6ff33] shadow"
                         />
                       </>
                     )}
