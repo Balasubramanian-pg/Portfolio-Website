@@ -19,10 +19,10 @@ function FeatureIllustration({ motif }: { motif: EdgeFeature["svgMotif"] }) {
         >
           <ellipse cx="145" cy="110" rx="100" ry="44" stroke="currentColor" strokeWidth="1.5" />
           <ellipse cx="145" cy="110" rx="70" ry="30" stroke="currentColor" strokeWidth="1.5" />
-          <ellipse cx="145" cy="110" rx="40" ry="16" stroke="#6ea8ff" strokeOpacity="0.45" strokeWidth="1.5" />
-          <circle cx="80" cy="84" r="5" fill="#0065fc" className="opacity-70 group-hover:opacity-100 transition-opacity" />
-          <circle cx="195" cy="134" r="4" fill="#6ea8ff" className="opacity-60 group-hover:opacity-100 transition-opacity" />
-          <circle cx="145" cy="110" r="6" fill="#a9ccff" className="opacity-50 group-hover:opacity-95 transition-opacity" />
+          <ellipse cx="145" cy="110" rx="40" ry="16" stroke="#a778ff" strokeOpacity="0.5" strokeWidth="1.5" />
+          <circle cx="80" cy="84" r="5" fill="#7d39eb" className="opacity-75 group-hover:opacity-100 transition-opacity" />
+          <circle cx="195" cy="134" r="4" fill="#c6ff33" className="opacity-65 group-hover:opacity-100 transition-opacity" />
+          <circle cx="145" cy="110" r="6" fill="#c4a5ff" className="opacity-55 group-hover:opacity-95 transition-opacity" />
         </svg>
       );
     case "layers":
@@ -36,23 +36,23 @@ function FeatureIllustration({ motif }: { motif: EdgeFeature["svgMotif"] }) {
           {/* Bottom dark layers */}
           <polygon
             points="120,104 205,134 120,164 35,134"
-            fill="#141418"
+            fill="#111116"
             stroke="rgba(255,255,255,0.14)"
             strokeWidth="1.2"
           />
           <polygon
             points="120,76 205,106 120,136 35,106"
-            fill="#191920"
+            fill="#17171f"
             stroke="rgba(255,255,255,0.18)"
             strokeWidth="1.2"
           />
-          {/* Top Cobalt Active Layer */}
+          {/* Top Violet Active Layer */}
           <polygon
             points="120,46 205,76 120,106 35,76"
-            fill="rgba(0,101,252,0.28)"
-            stroke="#4D94FF"
+            fill="rgba(125,57,235,0.34)"
+            stroke="#c6ff33"
             strokeWidth="1.5"
-            className="transition-all duration-500 group-hover:fill-[rgba(0,101,252,0.45)]"
+            className="transition-all duration-500 group-hover:fill-[rgba(125,57,235,0.5)]"
           />
         </svg>
       );
@@ -69,11 +69,11 @@ function FeatureIllustration({ motif }: { motif: EdgeFeature["svgMotif"] }) {
             stroke="currentColor"
             strokeWidth="1.5"
           />
-          <circle cx="45" cy="130" r="6" fill="#0a0a0a" stroke="#6ea8ff" strokeWidth="2" />
-          <circle cx="100" cy="130" r="5" fill="#0065fc" />
-          <circle cx="195" cy="75" r="5" fill="#6ea8ff" />
-          <circle cx="195" cy="130" r="5" fill="#0065fc" />
-          <circle cx="195" cy="162" r="5" fill="#a9ccff" />
+          <circle cx="45" cy="130" r="6" fill="#000000" stroke="#c6ff33" strokeWidth="2" />
+          <circle cx="100" cy="130" r="5" fill="#7d39eb" />
+          <circle cx="195" cy="75" r="5" fill="#c6ff33" />
+          <circle cx="195" cy="130" r="5" fill="#7d39eb" />
+          <circle cx="195" cy="162" r="5" fill="#c4a5ff" />
         </svg>
       );
     case "cube":
@@ -91,23 +91,23 @@ function FeatureIllustration({ motif }: { motif: EdgeFeature["svgMotif"] }) {
             strokeDasharray="4 4"
             strokeWidth="1.2"
           />
-          {/* Floating Cobalt Isometric Cube */}
+          {/* Floating Violet & Lime Isometric Cube */}
           <polygon
             points="120,42 168,64 120,86 72,64"
-            fill="rgba(77,148,255,0.45)"
-            stroke="#6ea8ff"
+            fill="rgba(198,255,51,0.38)"
+            stroke="#c6ff33"
             strokeWidth="1.4"
           />
           <polygon
             points="72,64 120,86 120,134 72,112"
-            fill="rgba(0,101,252,0.35)"
-            stroke="#4D94FF"
+            fill="rgba(125,57,235,0.42)"
+            stroke="#a778ff"
             strokeWidth="1.4"
           />
           <polygon
             points="168,64 120,86 120,134 168,112"
-            fill="rgba(0,101,252,0.22)"
-            stroke="#0065fc"
+            fill="rgba(125,57,235,0.24)"
+            stroke="#7d39eb"
             strokeWidth="1.4"
           />
         </svg>
@@ -164,7 +164,7 @@ export function EdgeFeaturesSection() {
                   <ul className="mt-6 space-y-2 text-sm text-white/85">
                     {feature.bullets.map((bullet) => (
                       <li key={bullet} className="flex items-center gap-2.5">
-                        <span className="inline-flex size-4 shrink-0 items-center justify-center rounded-full bg-primary/20 text-[#6ea8ff]">
+                        <span className="inline-flex size-4 shrink-0 items-center justify-center rounded-full bg-[#c6ff33]/15 text-[#c6ff33]">
                           <IconCheck className="size-3" />
                         </span>
                         <span>{bullet}</span>
