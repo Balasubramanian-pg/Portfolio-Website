@@ -2,7 +2,7 @@
 
 @theme inline {
   --font-sans: "Avenir Next Cyr", var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
-  --font-heading: "Berlin Sans FB Demi Bold", "Berlin Sans FB", "Berlin Sans", var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-syne), var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
 
   --color-background: var(--background);
