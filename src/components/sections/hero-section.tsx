@@ -11,10 +11,8 @@ import { HeroCommandCenter } from "@/components/sections/hero-command-center";
 
 export function HeroSection({
   onOpenContact,
-  onSelectProject,
 }: {
   onOpenContact: () => void;
-  onSelectProject: (id: string) => void;
 }) {
   const { scrollTo } = useLenisScroll();
 
@@ -72,8 +70,8 @@ export function HeroSection({
           </Button>
         </div>
 
-        {/* Interactive BI Command Center Mockup */}
-        <HeroCommandCenter onSelectProject={onSelectProject} />
+        {/* Live Embedded App Preview */}
+        <HeroCommandCenter />
       </div>
     </section>
   );
