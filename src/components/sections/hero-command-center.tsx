@@ -72,7 +72,7 @@ export function HeroCommandCenter({
   };
 
   return (
-    <ShineBorderFrame className="mx-auto mt-12 w-full max-w-5xl shadow-[0_24px_80px_rgba(0,101,252,0.16)]">
+    <ShineBorderFrame className="mx-auto mt-12 w-full max-w-5xl shadow-[0_24px_80px_rgba(125,57,235,0.22)]">
       {/* Browser Top Chrome */}
       <div className="flex items-center justify-between border-b border-white/10 bg-[#121215] px-4 py-2.5">
         <div className="flex items-center gap-1.5" aria-hidden="true">
@@ -128,7 +128,7 @@ export function HeroCommandCenter({
                     : "text-muted-foreground hover:bg-white/5 hover:text-white"
                 )}
               >
-                <IconDatabase className="size-3.5 text-[#6ea8ff]" />
+                <IconDatabase className="size-3.5 text-[#a778ff]" />
                 ADLS &amp; SQL
               </button>
               <button
@@ -141,7 +141,7 @@ export function HeroCommandCenter({
                     : "text-muted-foreground hover:bg-white/5 hover:text-white"
                 )}
               >
-                <IconChartBar className="size-3.5 text-[#a9ccff]" />
+                <IconChartBar className="size-3.5 text-[#c6ff33]" />
                 Case ROI
               </button>
             </div>
@@ -149,7 +149,7 @@ export function HeroCommandCenter({
 
           <div className="rounded-xl border border-white/10 bg-white/[0.03] p-3">
             <div className="flex items-center gap-1.5 text-[11px] font-medium text-white">
-              <span className="size-1.5 rounded-full bg-emerald-400" />
+              <span className="size-1.5 rounded-full bg-[#c6ff33]" />
               Active Availability
             </div>
             <p className="mt-1 font-mono text-[10px] text-muted-foreground">
@@ -196,7 +196,7 @@ export function HeroCommandCenter({
               >
                 {copiedId ? (
                   <>
-                    <IconCheck className="size-3 text-emerald-400" />
+                    <IconCheck className="size-3 text-[#c6ff33]" />
                     Email Copied
                   </>
                 ) : (
@@ -221,7 +221,7 @@ export function HeroCommandCenter({
                   <span className="font-mono text-base font-semibold text-white sm:text-lg">
                     {stat.value}
                   </span>
-                  <span className="hidden font-mono text-[10px] text-[#6ea8ff] sm:inline">
+                  <span className="hidden font-mono text-[10px] text-[#c6ff33] sm:inline">
                     {stat.delta}
                   </span>
                 </div>
@@ -239,7 +239,7 @@ export function HeroCommandCenter({
                     ? "Enterprise Stack Readiness"
                     : "Quantified Case Impact"}
                 </span>
-                <span className="inline-flex items-center gap-1 font-mono text-[10px] text-[#6ea8ff]">
+                <span className="inline-flex items-center gap-1 font-mono text-[10px] text-[#c6ff33]">
                   <IconTrendingUp className="size-3" />
                   Verified
                 </span>
@@ -256,7 +256,7 @@ export function HeroCommandCenter({
                     </span>
                     <div className="relative flex h-20 w-full items-end overflow-hidden rounded-md bg-white/[0.04]">
                       <div
-                        className="w-full rounded-t-md bg-gradient-to-t from-[#1447e6] via-[#0065fc] to-[#90c5ff] transition-all duration-500"
+                        className="w-full rounded-t-md bg-gradient-to-t from-[#5821b0] via-[#7d39eb] to-[#c6ff33] transition-all duration-500"
                         style={{ height: `${bar.pct}%` }}
                       />
                     </div>
@@ -287,19 +287,19 @@ export function HeroCommandCenter({
                   <>
                     <div className="flex items-center justify-between py-2">
                       <span className="text-white">Azure Data Lake Gen2 (ADLS)</span>
-                      <span className="font-mono text-[#6ea8ff]">300+ Users · 1.2K tx/day</span>
+                      <span className="font-mono text-[#c4a5ff]">300+ Users · 1.2K tx/day</span>
                     </div>
                     <div className="flex items-center justify-between py-2">
                       <span className="text-white">PostgreSQL / MySQL / SSMS</span>
-                      <span className="font-mono text-[#6ea8ff]">CTEs · Window · Tuning</span>
+                      <span className="font-mono text-[#c4a5ff]">CTEs · Window · Tuning</span>
                     </div>
                     <div className="flex items-center justify-between py-2">
                       <span className="text-white">Power BI &amp; Power Query (M)</span>
-                      <span className="font-mono text-[#6ea8ff]">DAX · RLS · C-Suite</span>
+                      <span className="font-mono text-[#c4a5ff]">DAX · RLS · C-Suite</span>
                     </div>
                     <div className="flex items-center justify-between py-2">
                       <span className="text-white">Git Release Governance</span>
-                      <span className="font-mono text-[#6ea8ff]">5 Enterprise Repos</span>
+                      <span className="font-mono text-[#c4a5ff]">5 Enterprise Repos</span>
                     </div>
                   </>
                 ) : (
@@ -326,11 +326,11 @@ export function HeroCommandCenter({
                           </div>
                         </div>
                         <div className="flex shrink-0 items-center gap-2">
-                          <span className="hidden items-center gap-1 text-[10px] text-emerald-400 sm:inline-flex">
+                          <span className="hidden items-center gap-1 text-[10px] text-[#c6ff33] sm:inline-flex">
                             <IconSparkles className="size-3" />
                             {item.status}
                           </span>
-                          <span className="font-mono text-[11px] text-[#90c5ff]">
+                          <span className="font-mono text-[11px] text-[#c4a5ff]">
                             {item.impact}
                           </span>
                         </div>
