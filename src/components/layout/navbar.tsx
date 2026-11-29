@@ -29,7 +29,7 @@ export function Navbar({ onOpenContact }: { onOpenContact: () => void }) {
 
   return (
     <header className="fixed inset-x-0 top-0 z-50 pt-4 px-4">
-      <div className="mx-auto max-w-7xl rounded-2xl border border-border bg-[#0a0a0a]/75 backdrop-blur-md shadow-[0_8px_32px_rgba(0,0,0,0.45)] transition-all duration-300">
+      <div className="mx-auto max-w-7xl rounded-2xl border border-border bg-black/80 backdrop-blur-md shadow-[0_8px_32px_rgba(0,0,0,0.65)] transition-all duration-300">
         <div className="flex h-14 items-center justify-between gap-2 px-3 sm:px-5">
           {/* Left: Solaris-inspired Brand Mark + Name */}
           <button
@@ -50,7 +50,7 @@ export function Navbar({ onOpenContact }: { onOpenContact: () => void }) {
                 strokeWidth="2.4"
                 strokeLinecap="round"
               />
-              <circle cx="14" cy="14" r="3" fill="#0a0a0a" stroke="currentColor" strokeWidth="2" />
+              <circle cx="14" cy="14" r="3" fill="#000000" stroke="currentColor" strokeWidth="2" />
             </svg>
             <span className="truncate whitespace-nowrap text-[13px] font-semibold tracking-tight text-white sm:text-base">
               Balasubramanian PG
