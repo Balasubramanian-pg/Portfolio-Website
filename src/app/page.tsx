@@ -6,6 +6,7 @@ import { Footer } from "@/components/layout/footer";
 import { HeroSection } from "@/components/sections/hero-section";
 import { LogoStripSection } from "@/components/sections/logo-strip-section";
 import { EdgeFeaturesSection } from "@/components/sections/edge-features-section";
+import { LiveReportsSection } from "@/components/sections/live-reports-section";
 import { CompetenciesSection } from "@/components/sections/competencies-section";
 import { ProjectsSection } from "@/components/sections/projects-section";
 import { AboutSpotlightSection } from "@/components/sections/about-spotlight-section";
@@ -34,6 +35,7 @@ export default function PortfolioPage() {
         <HeroSection onOpenContact={() => handleOpenContact()} />
         <LogoStripSection />
         <EdgeFeaturesSection />
+        <LiveReportsSection />
         <CompetenciesSection />
         <ProjectsSection onSelectProject={setSelectedProject} />
         <AboutSpotlightSection />
