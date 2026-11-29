@@ -130,7 +130,7 @@ export function EdgeFeaturesSection() {
             />
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground lg:text-base">
               What began as &ldquo;Data for the Terrified&rdquo; workshops has matured into
-              enterprise analytics transformation—empowering leadership to act
+              enterprise analytics transformation, empowering leadership to act
               with conviction.
             </p>
           </div>
