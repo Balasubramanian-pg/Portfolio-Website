@@ -59,7 +59,7 @@ export function EngagementsSection({
           />
           <p className="mt-4 text-sm text-muted-foreground lg:text-base">
             From focused DAX &amp; SQL audits to full-stack Power BI &amp; ADLS
-            ecosystems—available for consulting contracts or senior roles.
+            ecosystems, available for consulting contracts or senior roles.
           </p>
 
           {/* Pill Toggle */}
