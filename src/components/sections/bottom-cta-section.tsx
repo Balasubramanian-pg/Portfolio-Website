@@ -41,7 +41,7 @@ export function BottomCtaSection({
           <Button size="lg" variant="outline" onClick={handleCopyEmail}>
             {copied ? (
               <>
-                <IconCheck className="size-4 text-emerald-400" />
+                <IconCheck className="size-4 text-[#c6ff33]" />
                 Copied {PROFILE.email}
               </>
             ) : (
