@@ -23,7 +23,7 @@ export const EDGE_FEATURES: EdgeFeature[] = [
     id: "fullstack-bi",
     title: "Full-stack BI implementation",
     description:
-      "Beyond dashboard styling, I engineer end-to-end business intelligence architecture—from automated acquisition, schema normalization, and governance to performant DAX models and user adoption.",
+      "Beyond dashboard styling, I engineer end-to-end business intelligence architecture, from automated acquisition, schema normalization, and governance to performant DAX models and user adoption.",
     svgMotif: "layers",
   },
   {
@@ -42,7 +42,7 @@ export const EDGE_FEATURES: EdgeFeature[] = [
     id: "business-impact",
     title: "Results-oriented business impact",
     description:
-      "Every pipeline is benchmarked directly against financial and operational outcomes—cutting report turnaround by 70%, boosting data accuracy by 40%, and surfacing $500K+ in savings.",
+      "Every pipeline is benchmarked directly against financial and operational outcomes, cutting report turnaround by 70%, boosting data accuracy by 40%, and surfacing $500K+ in savings.",
     svgMotif: "cube",
   },
 ];
