@@ -15,6 +15,7 @@ import {
   DialogTitle,
 } from "@/components/ui/dialog";
 import type { ProjectItem } from "@/data/projects";
+import { assetPath } from "@/lib/utils";
 
 export function CaseStudyModal({
   project,
@@ -46,7 +47,7 @@ export function CaseStudyModal({
         {/* Preview Image */}
         <div className="mt-4 overflow-hidden rounded-xl border border-white/10 bg-[#18181b]">
           <img
-            src={project.image}
+            src={assetPath(project.image)}
             alt={project.title}
             loading="lazy"
             className="h-52 w-full object-cover object-center sm:h-60"
