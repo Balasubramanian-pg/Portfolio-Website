@@ -9,6 +9,7 @@ import { cn } from "@/lib/utils";
 
 const NAV_ITEMS = [
   { label: "Edge", target: "#edge" },
+  { label: "Live Reports", target: "#live-reports" },
   { label: "Competencies", target: "#competencies" },
   { label: "Case Studies", target: "#case-studies" },
   { label: "Engagements", target: "#engagements" },
