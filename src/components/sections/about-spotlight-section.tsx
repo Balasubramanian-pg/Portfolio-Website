@@ -3,7 +3,7 @@
 import * as React from "react";
 import { IconArrowUpRight } from "@tabler/icons-react";
 import { ABOUT_SLIDES, PROFILE } from "@/data/profile";
-import { cn } from "@/lib/utils";
+import { assetPath, cn } from "@/lib/utils";
 
 export function AboutSpotlightSection() {
   const [activeIdx, setActiveIdx] = React.useState(0);
@@ -46,7 +46,7 @@ export function AboutSpotlightSection() {
         <h2 className="text-2xl font-medium leading-snug tracking-tight text-white sm:text-3xl md:text-4xl">
           <span className="mr-3 inline-block align-middle overflow-hidden rounded-md border border-white/15 bg-card">
             <img
-              src={current.avatar}
+              src={assetPath(current.avatar)}
               alt={current.author}
               width={48}
               height={48}
