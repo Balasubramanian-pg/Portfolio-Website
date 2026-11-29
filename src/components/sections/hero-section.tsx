@@ -34,7 +34,7 @@ export function HeroSection({
           className="group relative mb-7 inline-flex items-center gap-2.5 rounded-full px-3.5 py-1.5 text-xs font-medium text-white/90 transition-transform hover:scale-[1.01] cursor-pointer"
         >
           <BorderBeam />
-          <span className="relative z-10 rounded-full bg-primary px-2 py-0.5 text-[11px] font-semibold text-primary-foreground">
+          <span className="relative z-10 rounded-full bg-[#c6ff33] px-2.5 py-0.5 text-[11px] font-semibold text-black">
             Available
           </span>
           <span className="relative z-10 text-xs text-white/90 sm:text-sm">
@@ -42,7 +42,7 @@ export function HeroSection({
           </span>
           <span className="relative z-10 inline-flex size-4 overflow-hidden">
             <IconArrowRight className="size-4 -translate-x-0 transition-transform duration-300 group-hover:translate-x-4" />
-            <IconArrowRight className="absolute size-4 -translate-x-4 text-[#6ea8ff] transition-transform duration-300 group-hover:translate-x-0" />
+            <IconArrowRight className="absolute size-4 -translate-x-4 text-[#c6ff33] transition-transform duration-300 group-hover:translate-x-0" />
           </span>
         </button>
 
@@ -51,6 +51,7 @@ export function HeroSection({
           as="h1"
           text="Transforming Complex Data into"
           accentText="Executive Strategy."
+          accentClassName="text-[#c6ff33]"
           className="max-w-4xl text-balance text-center text-[40px] font-semibold leading-[1.05] tracking-tighter text-white md:text-5xl lg:text-6xl"
         />
 
