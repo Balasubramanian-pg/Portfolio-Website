@@ -1,7 +1,8 @@
 @import "tailwindcss";
 
 @theme inline {
-  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Avenir Next Cyr", var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Berlin Sans FB Demi Bold", "Berlin Sans FB", "Berlin Sans", var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
 
   --color-background: var(--background);
@@ -76,6 +77,10 @@
     color: var(--foreground);
     font-family: var(--font-sans);
     overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
   }
 }
 
