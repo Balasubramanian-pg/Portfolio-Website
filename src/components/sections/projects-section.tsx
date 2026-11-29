@@ -47,8 +47,8 @@ function UseCaseSpotlightCard({
         </div>
 
         <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-white/[0.08] pt-4">
-          <div className="flex items-center gap-2 text-xs font-medium text-[#6ea8ff] sm:text-sm">
-            <IconTrendingUp className="size-4 shrink-0 text-primary" />
+          <div className="flex items-center gap-2 text-xs font-medium text-[#c6ff33] sm:text-sm">
+            <IconTrendingUp className="size-4 shrink-0 text-[#c6ff33]" />
             <span>{project.metricHighlight}</span>
           </div>
 
@@ -64,7 +64,7 @@ function UseCaseSpotlightCard({
               href={project.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 rounded-full bg-primary/15 px-3.5 py-1.5 text-xs font-medium text-[#90c5ff] transition-colors hover:bg-primary hover:text-white"
+              className="inline-flex items-center gap-1 rounded-full bg-primary/20 px-3.5 py-1.5 text-xs font-medium text-[#c4a5ff] transition-colors hover:bg-primary hover:text-white"
             >
               GitHub
               <IconArrowUpRight className="size-3.5" />
@@ -103,15 +103,15 @@ export function ProjectsSection({
           <TabsList>
             <TabsTrigger value="featured">
               Flagship Cases
-              <span className="font-mono text-[11px] text-[#6ea8ff]">5</span>
+              <span className="font-mono text-[11px] text-[#c6ff33]">5</span>
             </TabsTrigger>
             <TabsTrigger value="deep-dive">
               SQL &amp; Python Labs
-              <span className="font-mono text-[11px] text-[#6ea8ff]">7</span>
+              <span className="font-mono text-[11px] text-[#c6ff33]">7</span>
             </TabsTrigger>
             <TabsTrigger value="simulations">
               Forage Simulations
-              <span className="font-mono text-[11px] text-[#6ea8ff]">3</span>
+              <span className="font-mono text-[11px] text-[#c6ff33]">3</span>
             </TabsTrigger>
           </TabsList>
 
@@ -146,7 +146,7 @@ export function ProjectsSection({
             <SpotlightCard>
               <div className="flex flex-col items-start justify-between gap-5 p-6 sm:flex-row sm:items-center sm:p-8">
                 <div className="space-y-1.5">
-                  <div className="inline-flex items-center gap-2 font-mono text-xs text-[#6ea8ff]">
+                  <div className="inline-flex items-center gap-2 font-mono text-xs text-[#c6ff33]">
                     <IconCode className="size-4" />
                     CONTINUOUS PRACTICE
                   </div>
@@ -162,7 +162,7 @@ export function ProjectsSection({
                   href={PROFILE.links.leetcode}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex shrink-0 items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground shadow-[0_0_24px_rgba(0,101,252,0.35)] transition-colors hover:bg-primary/90"
+                  className="inline-flex shrink-0 items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground shadow-[0_0_24px_rgba(125,57,235,0.4)] transition-colors hover:bg-primary/90"
                 >
                   View LeetCode Profile
                   <IconArrowUpRight className="size-4" />
@@ -190,8 +190,8 @@ export function ProjectsSection({
                     </div>
 
                     <div className="mt-6 space-y-3 border-t border-white/[0.08] pt-4">
-                      <div className="flex items-center gap-2 text-xs text-[#6ea8ff]">
-                        <IconTrendingUp className="size-4 shrink-0 text-primary" />
+                      <div className="flex items-center gap-2 text-xs text-[#c6ff33]">
+                        <IconTrendingUp className="size-4 shrink-0 text-[#c6ff33]" />
                         <span>{project.metricHighlight}</span>
                       </div>
                       <div className="flex items-center gap-2">
@@ -206,7 +206,7 @@ export function ProjectsSection({
                           href={project.url}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1 rounded-full bg-primary/15 px-3 py-1.5 text-xs font-medium text-[#90c5ff] transition-colors hover:bg-primary hover:text-white"
+                          className="inline-flex items-center gap-1 rounded-full bg-primary/20 px-3 py-1.5 text-xs font-medium text-[#c4a5ff] transition-colors hover:bg-primary hover:text-white"
                         >
                           {project.ctaLabel}
                           <IconArrowUpRight className="size-3.5" />
