@@ -62,7 +62,7 @@ export function ContactModal({
       }
     }
 
-    const subject = encodeURIComponent(`[Portfolio Inquiry] ${scope} — ${name}`);
+    const subject = encodeURIComponent(`[Portfolio Inquiry] ${scope} - ${name}`);
     const body = encodeURIComponent(
       `Name: ${name}\nEmail: ${email}\nScope: ${scope}\n\n${message}`
     );
