@@ -14,7 +14,7 @@ export function Footer({ onOpenContact }: { onOpenContact: () => void }) {
   const { scrollTo } = useLenisScroll();
 
   return (
-    <footer className="relative overflow-hidden border-t border-border bg-[#0a0a0a]">
+    <footer className="relative overflow-hidden border-t border-border bg-black">
       {/* Solaris 4rem x 4rem #222222 Grid with Top-Fade Mask */}
       <div
         aria-hidden="true"
@@ -42,7 +42,7 @@ export function Footer({ onOpenContact }: { onOpenContact: () => void }) {
                   strokeWidth="2.4"
                   strokeLinecap="round"
                 />
-                <circle cx="14" cy="14" r="3" fill="#0a0a0a" stroke="currentColor" strokeWidth="2" />
+                <circle cx="14" cy="14" r="3" fill="#000000" stroke="currentColor" strokeWidth="2" />
               </svg>
               <span className="text-base font-semibold tracking-tight text-white">
                 {PROFILE.name}
